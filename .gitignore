@@ -1,0 +1,21 @@
+# Secrets and environment
+.env
+*.env.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large SQL Server backups (keep repo lightweight)
+*.bak
+*.trn
+*.mdf
+*.ldf
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
